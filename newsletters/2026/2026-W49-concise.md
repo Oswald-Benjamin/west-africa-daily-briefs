@@ -46,4 +46,3 @@ Full brief: https://github.com/Webara-Studio/west-africa-daily-briefs/blob/maste
 
 - [30 November — Local app and digital product ideas (tech)](https://github.com/Webara-Studio/west-africa-daily-briefs/blob/master/briefs/2026/11/2026-11-30-tech.md) — Demand evidence was thin; practical pilots include MoMo-linked merchant reconciliation and low-data services.
 - [2 December — Agribusiness and commodities](https://github.com/Webara-Studio/west-africa-daily-briefs/blob/master/briefs/2026/12/2026-12-02-agribusiness.md) — Cocoa weather volatility, uncertain benchmarks and buyer-backed post-harvest opportunities.
-- [6 December — Import trade trends](https://github.com/Webara-Studio/west-africa-daily-briefs/blob/master/briefs/2026/12/2026-12-06-trade.md) — Import data limitations, rising operating-cost signals and logistics opportunities around Tema and Kano.
